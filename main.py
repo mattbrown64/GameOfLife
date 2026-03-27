@@ -4,7 +4,7 @@ from game import Game
 
 WINDOW_TITLE = 'Game of Life - Cursor Editor'
 CELL_SIZE = 20
-FPS = 60
+FPS = 30
 
 
 def draw_grid(screen, game_obj, cursor):
@@ -31,7 +31,7 @@ def main():
     g = Game('Conway', width=40, height=30)
 
     screen_width = g.grid.width * CELL_SIZE
-    screen_height = g.grid.height * CELL_SIZE + 150  # add bottom area for text
+    screen_height = g.grid.height * CELL_SIZE + 200  # add bottom area for text
 
     screen = pygame.display.set_mode((screen_width, screen_height))
     pygame.display.set_caption(WINDOW_TITLE)
